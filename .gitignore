@@ -83,3 +83,7 @@ PlasticSCM/
 
 # ================= Other Cache =================
 sysinfo.txt
+
+# Unity 6 NDK / CMake debug cache
+.utmp/
+[Uu]tmp/

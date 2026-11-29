@@ -1,16 +1,16 @@
 # TraffiQuest (Final Year Project)
 
-**Interactive & Gamified Road Safety Simulation Platform**
+**Interactive Road-Safety Simulation Platform Built in C# & Unity**
 
-TraffiQuest is a Final Year Software Engineering Capstone project built to address the lack of structured, practical road-safety education for drivers, cyclists, and pedestrians in Pakistan through scenario-based simulations, interactive rule assessments, and progress tracking.
+TraffiQuest is a Final Year Software Engineering Capstone project built to address the lack of structured, interactive road-safety training for drivers, cyclists, and pedestrians through scenario-driven traffic simulations, rule-violation detection, and learner progression tracking.
 
 ---
 
-## Overview & Engineering Scope
+## Engineering Scope
 
-- **Scenario-Driven Traffic Simulations:** Five interactive road-safety simulation modules modeling real-world intersections, pedestrian crossings, right-of-way rules, and hazard reaction scenarios.
-- **Structured State & Progression:** Modular C# state handlers tracking learner decisions, traffic infractions, quiz outcomes, and completion milestones.
-- **Data & Analytics Modeling:** Structured user progression and assessment tracking to measure scenario mastery and provide immediate corrective feedback.
+- **Scenario-Driven Traffic Simulations:** Five interactive simulation modules modeling urban intersections, pedestrian crossings, right-of-way rules, and hazard-response timing.
+- **Modular C# State Controllers:** Object-oriented state machines tracking driver inputs, physics/raycast traffic infractions, quiz outcomes, and scenario completion states.
+- **Structured Assessment & Feedback:** Real-time scoring and post-scenario diagnostic feedback to measure learner mastery across traffic safety modules.
 
 ---
 
@@ -18,8 +18,8 @@ TraffiQuest is a Final Year Software Engineering Capstone project built to addre
 
 ```text
 FYP-TraffiQuest/
-├── Assets/            # Simulation scenes, C# state controllers, UI modules, and scenario logic
-├── Packages/          # Engine package manifest & dependencies
+├── Assets/            # Simulation scenes, C# state controllers, UI prefabs, and scenario logic
+├── Packages/          # Unity package manifest & lockfile
 └── ProjectSettings/   # Cross-platform build, physics, and input configurations
 ```
 
@@ -27,6 +27,6 @@ FYP-TraffiQuest/
 
 ## Tech Stack
 
-- **Core Logic & Simulation:** C#, Object-Oriented State Machines, Physics & Raycast Detection
-- **Platform & UI:** Unity Engine, Responsive Mobile UI Systems, SQL / Backend Progress Modeling
+- **Core Logic & Simulation:** C#, Object-Oriented State Machines, Physics & Raycast Collision Systems
+- **Engine & UI:** Unity Engine, Responsive Canvas UI Controllers
 - **Version Control:** Git
